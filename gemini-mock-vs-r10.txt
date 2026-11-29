@@ -1,0 +1,3 @@
+WINNER: B, margin 5.
+
+Entry B is built after its day had ended, successfully covering the completed events of 28 November 2026 without having to rely on speculative "votes happening later today" framing for its major leads. Entry A violates Criterion 1 by attempting to sum up a day (29 November 2026) while it is still happening, forcing it to include a "DATE CHECK" box explicitly listing out-of-date items and treating key events like the Spanish election and F1 race as uncompleted future events. Entry B follows the rules of the prompt by delivering a fully realized, retrospective front page of a completed news cycle.

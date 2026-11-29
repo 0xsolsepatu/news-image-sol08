@@ -1,0 +1,19 @@
+You are reviewing the DESIGN (not the facts) of a one-day newspaper front-page image entry for the make.fun competition news-image-20261129: "Sum up 29 November's world news in one image". The image is 1024x1024, drawn with Pillow. The judge is an AI that compares two images head-to-head on these criteria, most important first: (1) it is one day's news and names that day, with specific events of that day recognisable in the image; (2) selection and breadth: the day's most consequential stories, across regions and fields; (3) it reads: a viewer who missed the day can tell what happened from the image alone, each story clear from its picture and short labels; (4) it is a picture, not a wall of text; (5) craft: composition, legibility at small size.
+
+DESIGN (same proven layout as the prior two days' entries, which scored ~99% vs house images):
+- Cream paper, serif masthead "Sunday 29 November 2026" + red subhead (Hormuz tanker fire · Spain votes · Taiwan finals).
+- Top bar: 46 STORIES · 11 REGIONS · 13 SCENES · 20 SOURCES.
+- Region pills: N. AMERICA 10 · EUROPE 7 · MIDDLE EAST 6 · SE ASIA 6 · E. ASIA 5 · OCEANIA 4 · S. ASIA 3 · AFRICA 2 · LATIN AM. 1 · E. EUROPE 1 · WORLD 1.
+- UTC timeline strip, 5 items (00:46-08:00 UTC).
+- 3 lead panels with flat drawn scenes (tanker on fire at Hormuz; Spain ballot box; Taiwan ballot/referendum) + navy "THE DAY IN NUMBERS" stat box (38.7M Spain voters · 62% Taiwan nuclear yes · $5.78BN Bitcoin ETF outflows · 4-0 Brentford · M6.7 Kamchatka · 176 seats for Spain majority).
+- 10-card grid, each with a small drawn scene (Victoria landslide; Netanyahu-Eisenkot meeting; Kamchatka quake; Houthi claims; markets rebound; Brentford 4-0; Sweden Centre decides; Bitcoin below $60k; Swiss referendums; Ukraine oil sites), each with source tag and verification label (CONFIRMED / REPORTED / CLAIM).
+- Tail: 33 more stories in 3 columns. World map with 13 numbered pins (= pictured stories) + legend. DATE CHECK box (10 left-out items with their real dates, e.g. Kunar blast 28 Nov, Kuwait technicians 26 Nov, COP31 22 Nov). Footer with verification legend + sources.
+
+RESEARCH CAVEAT: this entry is built on the morning of 29 Nov itself (only ~3h into the UTC day), so the story file is the overnight/early-morning file: late-28-Nov-UTC events that fall on 29 Nov in Asia-Pacific time zones, 29 Nov morning roundups, and votes held today (Spain, Swiss, Sweden council). Spain's result, the F1 race, the Cygnus launch and Swiss results were NOT yet known and are framed as "today/tonight", never as results. Lag items are framed on their 29 Nov confirmation/first report.
+
+QUESTIONS:
+1. Is the story SELECTION right for 29 Nov? Which lead/grid story is weakest and what should replace it (from the tail)?
+2. Any layout/legibility risk at 1024px and at 300px thumbnail size (the judge sees the image; density vs readability)?
+3. Any date-anchoring risk: anything in the design that could make the judge think this is about 28 Nov or another day?
+4. Verdict: GO, GO-WITH-CHANGES (list them), or NO-GO — and why.
+Be specific and brief. Do NOT invent facts; if you doubt a fact, say which one and why, and I will verify it against the source.
